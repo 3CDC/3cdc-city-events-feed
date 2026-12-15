@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T02:16:48Z",
+  "generated_at_utc": "2026-12-15T08:08:25Z",
   "source": "Ticketmaster Discovery API",
   "query": {
     "city": "Cincinnati",
@@ -8,32 +8,8 @@
     "countryCode": "US",
     "lookahead_days": 30
   },
-  "event_count": 119,
+  "event_count": 118,
   "events": [
-    {
-      "id": "1kAOvP3bGA1Rdp3",
-      "name": "Cincinnati Bearcats Mens Basketball vs. Stetson Hatters Mens Basketball",
-      "url": "https://www.ticketmaster.com/cincinnati-bearcats-mens-basketball-vs-stetson-cincinnati-ohio-12-14-2026/event/160065498ABC3592",
-      "source": "Ticketmaster",
-      "start_local_date": "2026-12-14",
-      "start_local_time": "19:00:00",
-      "start_utc": "2026-12-15T00:00:00Z",
-      "date_tbd": false,
-      "date_tba": false,
-      "time_tba": false,
-      "venue": "Fifth Third Arena At Shoemaker Center",
-      "venue_id": "KovZpa39Ue",
-      "address": "2700 O'Varsity Way",
-      "city": "Cincinnati",
-      "state": "OH",
-      "country": "US",
-      "postal_code": "45221",
-      "latitude": 39.136235,
-      "longitude": -84.506836,
-      "segment": "Sports",
-      "genre": "Basketball",
-      "subgenre": "College"
-    },
     {
       "id": "Z7r9jZ1AAevCe",
       "name": "A Christmas Carol",
