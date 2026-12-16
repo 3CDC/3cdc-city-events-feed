@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T08:08:25Z",
+  "generated_at_utc": "2026-12-16T04:54:16Z",
   "source": "Ticketmaster Discovery API",
   "query": {
     "city": "Cincinnati",
@@ -8,56 +8,8 @@
     "countryCode": "US",
     "lookahead_days": 30
   },
-  "event_count": 118,
+  "event_count": 116,
   "events": [
-    {
-      "id": "Z7r9jZ1AAevCe",
-      "name": "A Christmas Carol",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevCe",
-      "source": "Ticketmaster",
-      "start_local_date": "2026-12-15",
-      "start_local_time": "19:00:00",
-      "start_utc": "2026-12-16T00:00:00Z",
-      "date_tbd": false,
-      "date_tba": false,
-      "time_tba": false,
-      "venue": "Cincinnati Playhouse In The Park",
-      "venue_id": "ZFr9jZ7v6a",
-      "address": "962 Mt Adams Cir.",
-      "city": "Cincinnati",
-      "state": "OH",
-      "country": "US",
-      "postal_code": "45202",
-      "latitude": 39.1064,
-      "longitude": -84.501404,
-      "segment": "Miscellaneous",
-      "genre": "Holiday",
-      "subgenre": "Holiday"
-    },
-    {
-      "id": "Z7r9jZ1AAvaJ4",
-      "name": "The Twelve Dates Of Christmas",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvaJ4",
-      "source": "Ticketmaster",
-      "start_local_date": "2026-12-15",
-      "start_local_time": "19:30:00",
-      "start_utc": "2026-12-16T00:30:00Z",
-      "date_tbd": false,
-      "date_tba": false,
-      "time_tba": false,
-      "venue": "Rosenthal Shelterhouse Theatre",
-      "venue_id": "Z7r9jZadBx",
-      "address": "962 Mt Adams Cir.",
-      "city": "Cincinnati",
-      "state": "OH",
-      "country": "US",
-      "postal_code": "45202",
-      "latitude": 39.1064,
-      "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
-    },
     {
       "id": "Z7r9jZ1AAevCd",
       "name": "A Christmas Carol",
@@ -150,9 +102,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "rZ7HnEZ1A4veOK",
@@ -318,9 +270,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAevCA",
@@ -510,9 +462,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAv3Jp",
@@ -630,9 +582,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAevC6",
@@ -750,9 +702,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAv3J9",
@@ -894,9 +846,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAv3Jb",
@@ -1230,9 +1182,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAeK8y",
@@ -1240,11 +1192,11 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeK8y",
       "source": "Ticketmaster",
       "start_local_date": "2026-12-22",
-      "start_local_time": "",
-      "start_utc": "",
+      "start_local_time": "20:30:00",
+      "start_utc": "2026-12-23T01:30:00Z",
       "date_tbd": false,
       "date_tba": false,
-      "time_tba": true,
+      "time_tba": false,
       "venue": "Cintas Center",
       "venue_id": "ZFr9jZdvvk",
       "address": "1624 Herald Ave",
@@ -1350,9 +1302,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAevCK",
@@ -1422,9 +1374,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "17AOv0G62ksCalX",
@@ -1566,9 +1518,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAevC4",
@@ -1686,9 +1638,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAAUrk",
@@ -1782,9 +1734,9 @@
       "postal_code": "45202",
       "latitude": 39.1064,
       "longitude": -84.501404,
-      "segment": "Undefined",
-      "genre": "",
-      "subgenre": ""
+      "segment": "Arts & Theatre",
+      "genre": "Theatre",
+      "subgenre": "Drama"
     },
     {
       "id": "Z7r9jZ1AAAUr6",
