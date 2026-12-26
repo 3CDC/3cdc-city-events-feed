@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T17:27:10Z",
+  "generated_at_utc": "2026-12-26T16:44:12Z",
   "source": "Ticketmaster Discovery API",
   "query": {
     "city": "Cincinnati",
@@ -8,7 +8,7 @@
     "countryCode": "US",
     "lookahead_days": 30
   },
-  "event_count": 82,
+  "event_count": 84,
   "events": [
     {
       "id": "Z7r9jZ1AAevCf",
@@ -1977,6 +1977,54 @@
       "segment": "Sports",
       "genre": "Basketball",
       "subgenre": "College"
+    },
+    {
+      "id": "Z7r9jZ1A7-aP3",
+      "name": "Maybe Happy Ending",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-aP3",
+      "source": "Ticketmaster",
+      "start_local_date": "2027-01-24",
+      "start_local_time": "13:00:00",
+      "start_utc": "2027-01-24T18:00:00Z",
+      "date_tbd": false,
+      "date_tba": false,
+      "time_tba": false,
+      "venue": "Aronoff Center-Procter & Gamble Hall",
+      "venue_id": "ZFr9jZe76F",
+      "address": "650 Walnut St.",
+      "city": "Cincinnati",
+      "state": "OH",
+      "country": "US",
+      "postal_code": "45202",
+      "latitude": 39.1064,
+      "longitude": -84.501404,
+      "segment": "Undefined",
+      "genre": "",
+      "subgenre": ""
+    },
+    {
+      "id": "Z7r9jZ1A7-aPK",
+      "name": "Maybe Happy Ending",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-aPK",
+      "source": "Ticketmaster",
+      "start_local_date": "2027-01-24",
+      "start_local_time": "18:30:00",
+      "start_utc": "2027-01-24T23:30:00Z",
+      "date_tbd": false,
+      "date_tba": false,
+      "time_tba": false,
+      "venue": "Aronoff Center-Procter & Gamble Hall",
+      "venue_id": "ZFr9jZe76F",
+      "address": "650 Walnut St.",
+      "city": "Cincinnati",
+      "state": "OH",
+      "country": "US",
+      "postal_code": "45202",
+      "latitude": 39.1064,
+      "longitude": -84.501404,
+      "segment": "Undefined",
+      "genre": "",
+      "subgenre": ""
     }
   ]
 }
